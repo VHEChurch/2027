@@ -3,43 +3,87 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Calendrier 2027 · Love Expression Assembly</title>
-<meta name="description" content="Toutes les activités 2027 de l’Église Vases d’Honneur d’Edmonton (Love Expression Assembly).">
+<title>2027 · Église Vases d’Honneur Edmonton</title>
+<meta name="description" content="L’année 2027 de l’Église Vases d’Honneur d’Edmonton (Love Expression Assembly) : calendriers et pages de l’année.">
 <meta name="theme-color" content="#5a1022">
-<meta property="og:title" content="Calendrier 2027 · Love Expression Assembly">
-<meta property="og:description" content="Toutes les activités de l’Église pour 2027, mois par mois.">
-<meta property="og:image" content="img/icone-512.png">
-<link rel="icon" href="img/favicon.png">
-<link rel="apple-touch-icon" href="img/icone-180.png">
-<link rel="stylesheet" href="fonts/fonts.css?v=6">
-<link rel="stylesheet" href="style.css?v=6">
+<meta property="og:title" content="2027 · Église Vases d’Honneur Edmonton">
+<meta property="og:description" content="Les calendriers et les pages de l’année 2027.">
+<meta property="og:image" content="https://2027.vhechurch.ca/commun/img/icone-512.png">
+<link rel="icon" href="commun/img/favicon.png">
+<link rel="apple-touch-icon" href="commun/img/icone-180.png">
+<link rel="stylesheet" href="commun/fonts/fonts.css?v=7">
+<style>
+:root { --base:#fffcf6; --creme:#faf4ea; --ink:#3b2421; --texte:#665951; --doux:#8c7d73; --ligne:#e6dacc; --vin:#791531; --vin-2:#5a1022; --vin-3:#3f0a17; --or:#aa792c; --or-clair:#d9b26a; --terra:#b5532c;
+  --titre:'Cormorant Garamond', Georgia, serif; --sans:'DM Sans', Arial, sans-serif; }
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font-family: var(--sans); color: var(--ink); background: var(--base); min-height: 100vh; display: flex; flex-direction: column; font-size: 15.5px; line-height: 1.5; }
+svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.hero { position: relative; overflow: hidden; color: #fff; background: radial-gradient(ellipse at 80% 10%, rgba(217,178,106,.22), transparent 55%), linear-gradient(115deg, var(--vin-3), var(--vin-2) 50%, #6c1429); padding: 28px 24px 120px; }
+.hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 90px; background: var(--base); clip-path: ellipse(75% 100% at 50% 100%); }
+.hero-in { max-width: 1120px; margin: 0 auto; position: relative; z-index: 1; }
+.logo { height: 64px; width: auto; display: block; }
+.kicker { display: flex; align-items: center; gap: 12px; margin-top: 70px; font-size: 12.5px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: var(--or-clair); }
+.kicker::before { content: ""; width: 44px; height: 1px; background: var(--or-clair); }
+h1 { font-family: var(--titre); font-weight: 700; font-size: clamp(64px, 11vw, 150px); line-height: .9; margin: 14px 0 0; letter-spacing: -.01em; }
+h1 em { font-style: italic; font-weight: 500; color: var(--or-clair); }
+.chapo { max-width: 56ch; font-size: 17px; color: rgba(255,248,240,.82); margin: 20px 0 0; }
+main { flex: 1; max-width: 1120px; width: 100%; margin: -60px auto 0; padding: 0 24px 70px; position: relative; z-index: 2; }
+.grille { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.carte { position: relative; display: flex; flex-direction: column; gap: 12px; padding: 28px 26px 24px; border-radius: 20px; background: #fff; border: 1px solid var(--ligne); text-decoration: none; color: inherit; box-shadow: 0 1px 2px rgba(59,36,33,.05), 0 14px 40px -18px rgba(59,36,33,.25); transition: transform .25s, box-shadow .25s, border-color .25s; min-height: 250px; }
+a.carte:hover { transform: translateY(-4px); border-color: var(--or-clair); box-shadow: 0 2px 4px rgba(59,36,33,.06), 0 24px 50px -20px rgba(59,36,33,.35); }
+.icone { width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; background: linear-gradient(135deg, #841c35, #5a1022); color: var(--or-clair); }
+.carte .etat { position: absolute; top: 24px; right: 22px; font-size: 11.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; padding: 5px 10px; border-radius: 999px; background: #f6e9cf; color: #74501a; }
+.carte .etat.ouvert { background: #e9f3ec; color: #2c6a43; }
+.carte h2 { font-family: var(--titre); font-size: 34px; line-height: 1.02; font-weight: 700; color: #481b21; margin: 8px 0 0; }
+.carte h2 em { font-style: italic; font-weight: 500; color: var(--or); }
+.carte p { margin: 0; color: var(--texte); font-size: 15px; }
+.carte .aller { margin-top: auto; display: inline-flex; align-items: center; gap: 8px; font-weight: 700; color: var(--vin); }
+.carte.bientot { background: var(--creme); box-shadow: none; border-style: dashed; }
+.carte.bientot .icone { background: #efe3d2; color: var(--or); }
+.carte.bientot h2 { color: #6b4b45; }
+footer { text-align: center; padding: 34px 20px 40px; border-top: 1px solid #efe6d9; color: var(--doux); font-size: 13px; background: var(--creme); }
+footer .signature { font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink); font-size: 12.5px; margin: 0 0 6px; }
+footer .signature b { color: var(--or); }
+footer p { margin: 0; }
+@media (max-width: 900px) { .grille { grid-template-columns: minmax(0, 1fr); } .carte { min-height: 0; } }
+@media (max-width: 600px) { .hero { padding: 20px 18px 100px; } .logo { height: 50px; } .kicker { margin-top: 44px; font-size: 11px; } .chapo { font-size: 15.5px; } main { padding: 0 14px 50px; } .carte { padding: 22px 20px; } .carte h2 { font-size: 29px; } }
+</style>
 </head>
 <body>
-<header class="haut">
-  <div class="haut-in">
-    <a class="marque" href="#/mois" aria-label="Calendrier 2027, accueil">
-      <img src="img/logo-lea.webp" alt="Love Expression Assembly · Vases d’Honneur Edmonton" width="420" height="302">
-      <span class="sep" aria-hidden="true"></span>
-      <span class="marque-titre"><span>Calendrier</span><b>2027</b></span>
-    </a>
-    <nav class="onglets" aria-label="Sections">
-      <a href="#/mois" data-onglet="cal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Calendrier</a>
-      <a href="#/ajouter" data-onglet="ajout"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 8v8M8 12h8"/></svg><span class="long">Ajouter une activité</span><span class="court">Ajouter</span></a>
-    </nav>
+<header class="hero">
+  <div class="hero-in">
+    <img class="logo" src="commun/img/logo-lea.webp" alt="Love Expression Assembly · Vases d’Honneur Edmonton" width="420" height="302">
+    <div class="kicker">Église Vases d’Honneur ✦ Edmonton</div>
+    <h1>L’année <em>2027</em></h1>
+    <p class="chapo">Les calendriers et les pages de l’année, réunis en un seul endroit, pour avancer ensemble.</p>
   </div>
 </header>
-
-<main id="app" tabindex="-1"></main>
-
-<footer class="pied">
+<main>
+  <div class="grille">
+    <a class="carte" href="calendrier-eglise/">
+      <span class="etat ouvert">Ouvert</span>
+      <span class="icone"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M8 14h2M14 14h2M8 17h2"/></svg></span>
+      <h2>Calendrier <em>de l’Église</em></h2>
+      <p>Toutes les activités de l’Église pour 2027 : cultes, Mercredis des Champions, jeûnes, camps, départements et GEM.</p>
+      <span class="aller">Ouvrir le calendrier <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </a>
+    <div class="carte bientot" aria-disabled="true">
+      <span class="etat">Bientôt</span>
+      <span class="icone"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-4 3.6-6 7-6s6.2 2 7 6"/></svg></span>
+      <h2>Calendrier <em>du pasteur</em></h2>
+      <p>Les rendez-vous et les déplacements du pasteur pour l’année.</p>
+    </div>
+    <div class="carte bientot" aria-disabled="true">
+      <span class="etat">Bientôt</span>
+      <span class="icone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C6.5 4.5 9.5 4.5 12 6c2.5-1.5 5.5-1.5 8-.5v13c-2.5-1-5.5-1-8 .5-2.5-1.5-5.5-1.5-8-.5z"/><path d="M12 6v13"/></svg></span>
+      <h2>Calendrier <em>des enseignements</em></h2>
+      <p>Les thèmes et les séries d’enseignement de l’année.</p>
+    </div>
+  </div>
+</main>
+<footer>
   <p class="signature">Partager l’amour de <b>Christ</b> pour changer le monde</p>
   <p>Église Vases d’Honneur · Love Expression Assembly · 8830, 62e Avenue NO, Edmonton</p>
 </footer>
-
-<div id="modale" class="modale" hidden></div>
-<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
-
-<script src="config.js?v=6"></script>
-<script src="app.js?v=6"></script>
 </body>
 </html>

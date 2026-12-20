@@ -403,3 +403,5 @@ h1 em, h2 em { font-style: italic; font-weight: 500; color: var(--or); }
 @media (max-width: 760px) { .ag-corps { max-height: none; } }
 @media (max-width: 760px) { .case .ev, .case .plus { display: none !important; } }
 @media (max-width: 760px) { .titre-periode { white-space: nowrap; text-align: center; } .nav-date .btn.discret { display: none; } }
+.pied-lien { margin-top: 10px !important; }
+.pied-lien a { color: var(--vin); font-weight: 500; text-underline-offset: 3px; }
