@@ -178,7 +178,7 @@ function pageCal(vue, arg) {
     </div>
     ${barreOutils(vue, d)}
     ${barreFiltres()}
-    <div class="cle-ev"><span><i style="background:var(--vin)"></i>Activité majeure</span><span><i style="background:#2d2240"></i>Mercredis des Champions</span><span><i style="background:#c9a35a"></i>Jeûne</span><span><i style="background:var(--terra)"></i>Séminaire · activité mineure</span><span><i style="background:#6a4f93"></i>Groupe précis</span></div>
+    <div class="cle-ev"><span><i style="background:var(--vin)"></i>Activité majeure</span><span><i style="background:#2d2240"></i>Mercredis des Champions</span><span><i style="background:#c9a35a"></i>Jeûne</span><span><i style="background:var(--terra)"></i>Séminaire du jeûne</span><span><i style="background:var(--terra-pale);box-shadow:inset 3px 0 0 var(--terra)"></i>Activité mineure</span><span><i style="background:#6a4f93"></i>Groupe précis</span></div>
     <div id="vue">${({ annee: vueAnnee, mois: vueMois, semaine: vueSemaine, jour: vueJour, liste: vueListe })[vue](d)}</div>
     ${blocAPreciser()}
   </div>`;
