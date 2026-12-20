@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calendrier 2027 · Love Expression Assembly</title>
+<meta name="description" content="Toutes les activités 2027 de l’Église Vases d’Honneur d’Edmonton (Love Expression Assembly).">
+<meta name="theme-color" content="#5a1022">
+<meta property="og:title" content="Calendrier 2027 · Love Expression Assembly">
+<meta property="og:description" content="Toutes les activités de l’Église pour 2027, mois par mois.">
+<meta property="og:image" content="img/icone-512.png">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/icone-180.png">
+<link rel="stylesheet" href="fonts/fonts.css?v=3">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+<header class="haut">
+  <div class="haut-in">
+    <a class="marque" href="#/mois" aria-label="Calendrier 2027, accueil">
+      <img src="img/logo-lea.webp" alt="Love Expression Assembly · Vases d’Honneur Edmonton" width="420" height="302">
+      <span class="sep" aria-hidden="true"></span>
+      <span class="marque-titre"><span>Calendrier</span><b>2027</b></span>
+    </a>
+    <nav class="onglets" aria-label="Sections">
+      <a href="#/mois" data-onglet="cal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Calendrier</a>
+      <a href="#/ajouter" data-onglet="ajout"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 8v8M8 12h8"/></svg><span class="long">Ajouter une activité</span><span class="court">Ajouter</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<footer class="pied">
+  <p class="signature">Partager l’amour de <b>Christ</b> pour changer le monde</p>
+  <p>Église Vases d’Honneur · Love Expression Assembly · 8830, 62e Avenue NO, Edmonton</p>
+</footer>
+
+<div id="modale" class="modale" hidden></div>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="config.js?v=3"></script>
+<script src="app.js?v=3"></script>
+</body>
+</html>
