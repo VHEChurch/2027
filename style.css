@@ -402,3 +402,4 @@ h1 em, h2 em { font-style: italic; font-weight: 500; color: var(--or); }
 .ag-col { background-image: repeating-linear-gradient(to bottom, transparent 0, transparent 47px, var(--ligne-2) 47px, var(--ligne-2) 48px); }
 @media (max-width: 760px) { .ag-corps { max-height: none; } }
 @media (max-width: 760px) { .case .ev, .case .plus { display: none !important; } }
+@media (max-width: 760px) { .titre-periode { white-space: nowrap; text-align: center; } .nav-date .btn.discret { display: none; } }
