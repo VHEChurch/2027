@@ -18,7 +18,7 @@
 *, *::before, *::after { box-sizing: border-box; }
 body { margin: 0; font-family: var(--sans); color: var(--ink); background: var(--base); min-height: 100vh; display: flex; flex-direction: column; font-size: 15.5px; line-height: 1.5; }
 svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; flex: none; }
-.hero { position: relative; overflow: hidden; color: #fff; background: radial-gradient(ellipse at 80% 10%, rgba(217,178,106,.22), transparent 55%), linear-gradient(115deg, var(--vin-3), var(--vin-2) 50%, #6c1429); padding: 28px 24px 120px; }
+.hero { position: relative; overflow: hidden; color: #fff; background: radial-gradient(ellipse at 80% 10%, rgba(217,178,106,.22), transparent 55%), linear-gradient(115deg, var(--vin-3), var(--vin-2) 50%, #6c1429); padding: 28px 24px 120px; border-bottom: 2px solid var(--base); margin-bottom: -2px; }
 .hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 90px; background: var(--base); clip-path: ellipse(75% 100% at 50% 100%); }
 .hero-in { max-width: 1120px; margin: 0 auto; position: relative; z-index: 1; }
 .logo { height: 64px; width: auto; display: block; }
@@ -28,7 +28,7 @@ h1 { font-family: var(--titre); font-weight: 700; font-size: clamp(64px, 11vw, 1
 h1 em { font-style: italic; font-weight: 500; color: var(--or-clair); }
 .chapo { max-width: 56ch; font-size: 17px; color: rgba(255,248,240,.82); margin: 20px 0 0; }
 main { flex: 1; max-width: 1120px; width: 100%; margin: -60px auto 0; padding: 0 24px 70px; position: relative; z-index: 2; }
-.grille { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.grille { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
 .carte { position: relative; display: flex; flex-direction: column; gap: 12px; padding: 28px 26px 24px; border-radius: 20px; background: #fff; border: 1px solid var(--ligne); text-decoration: none; color: inherit; box-shadow: 0 1px 2px rgba(59,36,33,.05), 0 14px 40px -18px rgba(59,36,33,.25); transition: transform .25s, box-shadow .25s, border-color .25s; min-height: 250px; }
 a.carte:hover { transform: translateY(-4px); border-color: var(--or-clair); box-shadow: 0 2px 4px rgba(59,36,33,.06), 0 24px 50px -20px rgba(59,36,33,.35); }
 .icone { width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; background: linear-gradient(135deg, #841c35, #5a1022); color: var(--or-clair); }
@@ -72,12 +72,6 @@ footer p { margin: 0; }
       <span class="icone"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-4 3.6-6 7-6s6.2 2 7 6"/></svg></span>
       <h2>Calendrier <em>du pasteur</em></h2>
       <p>Les rendez-vous et les déplacements du pasteur pour l’année.</p>
-    </div>
-    <div class="carte bientot" aria-disabled="true">
-      <span class="etat">Bientôt</span>
-      <span class="icone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C6.5 4.5 9.5 4.5 12 6c2.5-1.5 5.5-1.5 8-.5v13c-2.5-1-5.5-1-8 .5-2.5-1.5-5.5-1.5-8-.5z"/><path d="M12 6v13"/></svg></span>
-      <h2>Calendrier <em>des enseignements</em></h2>
-      <p>Les thèmes et les séries d’enseignement de l’année.</p>
     </div>
   </div>
 </main>
