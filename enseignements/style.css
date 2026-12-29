@@ -23,7 +23,7 @@ h1 { font-size: clamp(38px, 4.8vw, 60px); letter-spacing: -.01em; }
 /* ---------- En-tête ---------- */
 .haut { position: sticky; top: 0; z-index: 40; background: linear-gradient(100deg, var(--vin-3), var(--vin-2) 45%, #6c1429); box-shadow: 0 1px 0 rgba(217,178,106,.35); }
 .haut-in { max-width: 1360px; margin: 0 auto; padding: 0 24px; height: var(--haut); display: flex; align-items: center; gap: 22px; color: #fff; }
-.marque { display: flex; align-items: center; gap: 14px; text-decoration: none; color: #fff; } .marque img { height: 42px; width: auto; }
+.marque { display: flex; align-items: center; gap: 14px; text-decoration: none; color: #fff; } .marque img { height: 32px; width: auto; }
 .marque span { padding: 7px 0 7px 15px; border-left: 1px solid rgba(217,178,106,.45); font-family: var(--titre); font-size: 24px; font-weight: 700; line-height: 1; } .marque em { font-weight: 500; color: var(--or-clair); }
 .menu { margin-left: auto; display: flex; gap: 4px; }
 .menu a, .haut button { display: inline-flex; align-items: center; gap: 8px; height: 42px; padding: 0 15px; border: 0; border-radius: 10px; background: none; color: rgba(255,252,246,.82); font-weight: 500; text-decoration: none; }
@@ -156,7 +156,7 @@ kbd { font-family: var(--sans); font-size: 12px; font-weight: 700; padding: 2px 
 }
 @media (max-width: 760px) {
   :root { --haut: 58px; }
-  .haut-in { padding: 0 14px; gap: 6px; height: 58px; } .marque { gap: 10px; min-width: 0; } .marque img { height: 31px; } .marque span { font-size: 17px; padding: 3px 0 3px 10px; } .marque em { display: block; } .haut .outil:first-of-type { margin-left: auto; }
+  .haut-in { padding: 0 14px; gap: 6px; height: 58px; } .marque { gap: 10px; min-width: 0; } .marque img { height: 27px; } .marque span { font-size: 17px; padding: 3px 0 3px 10px; } .marque em { display: block; } .haut .outil:first-of-type { margin-left: auto; }
   .menu { position: fixed; inset: auto 0 0; z-index: 50; margin: 0; background: var(--vin-3); padding: 6px 8px calc(6px + env(safe-area-inset-bottom)); } .menu a { flex: 1; flex-direction: column; gap: 2px; height: 50px; justify-content: center; font-size: 12.5px; } .en-fiche .menu { display: none; }
   .page { padding: 22px 14px 96px; } .tete-an .btn { width: 100%; } .prochain { padding: 22px; } .annee { grid-template-columns: minmax(0, 1fr); }
   .connexion { grid-template-columns: minmax(0, 1fr); align-content: start; } .c-image { padding: 24px 22px 34px; gap: 34px; } .c-image img { height: 48px; } .c-image h1 { font-size: 46px; margin: 10px 0 12px; } .c-image p:last-child { font-size: 15px; } .c-verrou { display: none; } .c-form { padding: 28px 0 40px; }
@@ -190,5 +190,5 @@ kbd { font-family: var(--sans); font-size: 12px; font-weight: 700; padding: 2px 
 @media (max-width: 480px) { .marqueur button { font-size: 13px; gap: 5px; padding: 0 7px; } .f-cote nav button:not(.replier) svg { display: none; } }
 
 /* En-tête : le logo horizontal sur tablette et petits téléphones */
-@media (min-width: 761px) and (max-width: 1000px) { .haut-in { gap: 10px; } .marque { gap: 11px; } .marque img { height: 34px; } .marque span { font-size: 18px; padding: 3px 0 3px 11px; } .marque em { display: block; } .menu a { padding: 0 11px; } .menu { gap: 2px; } }
-@media (max-width: 400px) { .marque { gap: 8px; } .marque img { height: 28px; } .marque span { font-size: 15.5px; padding-left: 9px; } }
+@media (min-width: 761px) and (max-width: 1000px) { .haut-in { gap: 10px; } .marque { gap: 11px; } .marque img { height: 29px; } .marque span { font-size: 18px; padding: 3px 0 3px 11px; } .marque em { display: block; } .menu a { padding: 0 11px; } .menu { gap: 2px; } }
+@media (max-width: 400px) { .marque { gap: 8px; } .marque img { height: 26px; } .marque span { font-size: 15.5px; padding-left: 9px; } }
