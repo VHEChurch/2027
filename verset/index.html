@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mon verset de l’année 2027 · Vases d’Honneur Edmonton</title>
+<meta name="description" content="Tirez votre verset biblique pour l’année 2027. Draw your Bible verse for 2027.">
+<meta name="theme-color" content="#1d0a06">
+<meta property="og:title" content="Mon verset de l’année 2027">
+<meta property="og:description" content="Tirez votre verset pour 2027 · Draw your verse for 2027">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://2027.vhechurch.ca/verset/">
+<meta property="og:image" content="https://2027.vhechurch.ca/verset/img/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="../commun/img/favicon.png?v=8">
+<link rel="apple-touch-icon" href="../commun/img/icone-180.png?v=8">
+<link rel="stylesheet" href="../commun/fonts/fonts.css?v=7">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body data-etat="charge">
+<canvas id="fond" aria-hidden="true"></canvas>
+<canvas id="or" aria-hidden="true"></canvas>
+<header class="haut">
+  <a href="https://www.vhechurch.ca" class="marque"><img src="../commun/img/logo-love-expression.webp" alt="Love Expression Assembly" width="1000" height="229"></a>
+  <div class="langues" role="group" aria-label="Langue / Language"><button type="button" data-lang="fr">FR</button><button type="button" data-lang="en">EN</button></div>
+</header>
+
+<main>
+  <section class="accueil" id="accueil">
+    <div class="entete">
+      <img class="nuit" id="nuit" src="img/nuit-fr.webp" alt="Nuit de Gloire, la Traversée des Églises VH" width="720" height="313">
+      <h1><span class="t1" data-t="t1"></span><span class="t2" data-t="t2"></span><span class="t3">2027</span></h1>
+    </div>
+    <div class="manege" id="manege" aria-hidden="true"><div class="anneau" id="anneau"></div></div>
+    <div class="appel">
+      <div class="compte" id="compte" hidden><p data-t="ouvre"></p><div class="chiffres" id="chiffres" role="timer"></div></div>
+      <button class="bouton" id="tirer" type="button" hidden><span data-t="tirer"></span></button>
+      <button class="lien" id="revoir" type="button" hidden data-t="revoir"></button>
+      <p class="etat" id="etat" role="status"></p>
+    </div>
+  </section>
+
+  <section class="tirage" id="tirage" hidden>
+    <p class="surtitre" id="surtitre"></p>
+    <div class="scene" id="scene"><div class="carte" id="carte" tabindex="0" role="button">
+      <div class="face recto"><img id="i-recto" alt="" draggable="false"><i class="reflet"></i></div>
+      <div class="face verso"><img id="i-verso" alt="" draggable="false"><i class="reflet"></i></div>
+    </div><div class="ombre" id="ombre"></div></div>
+    <p class="indice" id="indice"></p>
+    <div class="suite" id="suite" hidden>
+      <div class="actions">
+        <button class="bouton" id="b-telecharger" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11 12 15.5 16.500 11M5 19.500h14"/></svg><span data-t="telecharger"></span></button>
+        <button class="bouton clair" id="b-partager" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M8 7.500 12 3.500l4 4M6 11v8.500h12V11"/></svg><span data-t="partager"></span></button>
+        <button class="bouton clair rond" id="b-agrandir" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg><span data-t="agrandir"></span></button>
+      </div>
+      <blockquote class="anglais" id="anglais"><p id="en-texte" lang="en"></p><cite id="en-ref" lang="en"></cite></blockquote>
+      <p class="priere" data-t="priere"></p>
+      <div class="maison" id="maison"></div>
+      <button class="lien" id="proche" type="button" data-t="proche"></button>
+    </div>
+  </section>
+
+  <section class="sens" id="sens">
+    <h2 data-t="sensT"></h2><p data-t="sens1"></p><p data-t="sens2"></p>
+    <ol><li><b data-t="e1t"></b><span data-t="e1"></span></li><li><b data-t="e2t"></b><span data-t="e2"></span></li><li><b data-t="e3t"></b><span data-t="e3"></span></li></ol>
+  </section>
+</main>
+<footer><p class="signature" id="signature"></p><p>Église Vases d’Honneur · Love Expression Assembly · Edmonton<br><a href="mailto:info@vhechurch.ca">info@vhechurch.ca</a></p></footer>
+
+<dialog id="d-fichiers"><form method="dialog"><h2 data-t="choix"></h2>
+  <button type="button" class="choix" data-f="verset"><b data-t="f1t"></b><span data-t="f1"></span></button>
+  <button type="button" class="choix" data-f="deux"><b data-t="f2t"></b><span data-t="f2"></span></button>
+  <button type="button" class="choix" data-f="ecran"><b data-t="f3t"></b><span data-t="f3"></span></button>
+  <button type="button" class="choix" data-f="pdf"><b data-t="f4t"></b><span data-t="f4"></span></button>
+  <p class="note" id="note-fichier" role="status"></p><button class="lien" value="x" data-t="fermer"></button></form></dialog>
+<dialog id="d-proche"><form method="dialog" id="f-proche"><h2 data-t="pourQui"></h2><p data-t="pourQui2"></p><label for="nom" data-t="prenom"></label><input id="nom" maxlength="24" autocomplete="off" required>
+  <button class="bouton" value="ok"><span data-t="tirerSon"></span></button><button class="lien" value="x" formnovalidate data-t="fermer"></button></form></dialog>
+<dialog id="d-grand"><img id="grand" alt=""><button type="button" class="croix" id="grand-x" aria-label="×">×</button><p id="grand-i"></p></dialog>
+<noscript><p style="position:relative;z-index:9;padding:40px;color:#fff">Activez JavaScript pour tirer votre verset. Please enable JavaScript.</p></noscript>
+<script type="module" src="app.js?v=1"></script>
+</body>
+</html>
