@@ -37,7 +37,7 @@ let minuteur; function attendre() { phase = 'attente'; etat(); manege(null); $('
 function chiffres() { const r = Math.max(0, Math.ceil((ouverture - Date.now() - decalage) / 1000)), l = [[r / 86400 | 0, 'j'], [(r / 3600 | 0) % 24, 'h'], [(r / 60 | 0) % 60, 'm'], [r % 60, 's']]; if (!l[0][0]) l.shift(); $('chiffres').innerHTML = l.map(([n, k]) => `<div><b>${String(n).padStart(2, '0')}</b><span>${t(k)}</span></div>`).join(''); return r; }
 // ---------- manege des cartes
 const anneau = $('anneau'), M = { a: 0, v: -.16, tire: null, pousse: 0, ech: 1 }; let N = 20;
-function manege(l) { anneau.innerHTML = ''; for (let i = 0; i < N; i++) { const d = document.createElement('div'); if (l) d.style.backgroundImage = `url(${l[i]})`; else d.className = 'scelle'; anneau.append(d); } placer(); }
+function manege(l) { anneau.innerHTML = ''; for (let i = 0; i < 20; i++) { const d = document.createElement('div'); if (l) d.style.backgroundImage = `url(${l[i]})`; else d.className = 'scelle'; anneau.append(d); } placer(); }
 // Telephone : deux couronnes de 10 cartes qui tournent en sens contraire. Ordinateur : une grande couronne de 20.
 function placer() { M.deux = innerWidth < 760 && innerHeight > innerWidth; N = M.deux ? 10 : 20; const w = anneau.clientWidth, R = w / 2 / Math.tan(Math.PI / N) * 1.07; M.R = R; M.h = w * 2 / 3; } addEventListener('resize', placer);
 $('manege').addEventListener('pointerdown', e => { M.tire = { x: e.clientX, a: M.a, id: e.pointerId, t: performance.now() }; $('manege').setPointerCapture(e.pointerId); });
